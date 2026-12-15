@@ -6,6 +6,8 @@ Analisar dados meteorológicos históricos de Marília-SP para produzir informa�
 ## Público-alvo
 Profissionais que realizam entregas nas ruas.
 
+
+--- por favor leia o relatório final para compreender melhor o projeto  ----
 ## Fonte e variáveis
 - Fonte: API histórica Open-Meteo (`https://archive-api.open-meteo.com/v1/archive`).
 - Coordenadas usadas: latitude `-22.2171`, longitude `-49.9501` 
